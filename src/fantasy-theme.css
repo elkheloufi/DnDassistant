@@ -1,0 +1,381 @@
+/* Fantasy Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=MedievalSharp&family=UnifrakturMaguntia&display=swap');
+
+/* Fantasy D&D Theme Styles */
+:root {
+  --fantasy-dark: #1a1208;
+  --fantasy-darker: #0f0a03;
+  --fantasy-gold: #c8a951;
+  --fantasy-gold-light: #e6d8a9;
+  --fantasy-red: #8b0000;
+  --fantasy-red-light: #b22222;
+  --fantasy-green: #006400;
+  --fantasy-green-light: #228b22;
+  --fantasy-blue: #00008b;
+  --fantasy-blue-light: #4169e1;
+  --fantasy-purple: #4b0082;
+  --fantasy-purple-light: #9370db;
+  --fantasy-parchment: #f5f1e6;
+  --fantasy-parchment-dark: #e8e2d1;
+  --fantasy-stone: #8a8a8a;
+  --fantasy-stone-light: #a9a9a9;
+}
+
+.fantasy-body {
+  background: linear-gradient(135deg, var(--fantasy-dark) 0%, var(--fantasy-darker) 100%);
+  color: var(--fantasy-parchment);
+  font-family: 'MedievalSharp', cursive;
+  min-height: 100vh;
+}
+
+.fantasy-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Navigation Styles */
+.fantasy-nav {
+  background: linear-gradient(to bottom, var(--fantasy-red), var(--fantasy-red-light));
+  border-bottom: 3px solid var(--fantasy-gold);
+  padding: 1rem 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.fantasy-nav-content {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.fantasy-nav-group {
+  position: relative;
+}
+
+.fantasy-nav-button {
+  background: var(--fantasy-gold);
+  color: var(--fantasy-dark);
+  border: 2px solid var(--fantasy-dark);
+  padding: 0.75rem 1.5rem;
+  font-family: 'Cinzel', serif;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.3);
+}
+
+.fantasy-nav-button:hover {
+  background: var(--fantasy-gold-light);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.fantasy-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: var(--fantasy-parchment);
+  border: 2px solid var(--fantasy-gold);
+  border-radius: 8px;
+  padding: 0.5rem;
+  min-width: 200px;
+  display: none;
+  z-index: 1000;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.fantasy-nav-group:hover .fantasy-dropdown {
+  display: block;
+}
+
+.fantasy-dropdown-button {
+  background: var(--fantasy-parchment);
+  color: var(--fantasy-dark);
+  border: 1px solid var(--fantasy-parchment-dark);
+  padding: 0.75rem 1rem;
+  width: 100%;
+  text-align: left;
+  font-family: 'MedievalSharp', cursive;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 4px;
+}
+
+.fantasy-dropdown-button:hover {
+  background: var(--fantasy-gold-light);
+  border-color: var(--fantasy-gold);
+}
+
+/* Main Content Styles */
+.fantasy-main {
+  padding: 2rem 0;
+}
+
+.fantasy-welcome {
+  text-align: center;
+  background: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxkZWZzPjxwYXR0ZXJuIGlkPSJwYXR0ZXJuIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgcGF0dGVyblRyYW5zZm9ybT0icm90YXRlKDQ1KSI+PGNpcmNsZSBjeD0iNTAiIGN5PSI1MCIgcj0iMiIgZmlsbD0iI2M4YTk1MSIgZmlsbC1vcGFjaXR5PSIwLjEiLz48L3BhdHRlcm4+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjcGF0dGVybikiLz48L3N2Zz4=');
+  border: 3px solid var(--fantasy-gold);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.fantasy-title {
+  font-family: 'UnifrakturMaguntia', cursive;
+  font-size: 3.5rem;
+  color: var(--fantasy-gold);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin-bottom: 1rem;
+}
+
+.fantasy-subtitle {
+  font-family: 'Cinzel', serif;
+  font-size: 1.5rem;
+  color: var(--fantasy-parchment);
+  margin-bottom: 1rem;
+}
+
+.fantasy-status {
+  font-family: 'MedievalSharp', cursive;
+  color: var(--fantasy-green-light);
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* Card Styles */
+.fantasy-card {
+  background: var(--fantasy-parchment);
+  border: 2px solid var(--fantasy-gold);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  color: var(--fantasy-dark);
+}
+
+.fantasy-card-title {
+  font-family: 'Cinzel', serif;
+  font-size: 1.8rem;
+  color: var(--fantasy-red);
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--fantasy-gold);
+  padding-bottom: 0.5rem;
+}
+
+/* Button Styles */
+.fantasy-button {
+  background: linear-gradient(to bottom, var(--fantasy-red), var(--fantasy-red-light));
+  color: white;
+  border: 2px solid var(--fantasy-dark);
+  padding: 0.75rem 1.5rem;
+  font-family: 'Cinzel', serif;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.fantasy-button:hover {
+  background: linear-gradient(to bottom, var(--fantasy-red-light), var(--fantasy-red));
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.fantasy-button-secondary {
+  background: var(--fantasy-stone);
+  color: white;
+  border: 2px solid var(--fantasy-dark);
+}
+
+.fantasy-button-secondary:hover {
+  background: var(--fantasy-stone-light);
+}
+
+/* Form Styles */
+.fantasy-input {
+  background: var(--fantasy-parchment);
+  border: 2px solid var(--fantasy-gold);
+  border-radius: 6px;
+  padding: 0.75rem;
+  font-family: 'MedievalSharp', cursive;
+  font-size: 1rem;
+  color: var(--fantasy-dark);
+}
+
+.fantasy-input:focus {
+  outline: none;
+  border-color: var(--fantasy-red);
+  box-shadow: 0 0 0 3px rgba(139, 0, 0, 0.1);
+}
+
+.fantasy-label {
+  display: block;
+  font-family: 'Cinzel', serif;
+  font-weight: bold;
+  color: var(--fantasy-dark);
+  margin-bottom: 0.5rem;
+}
+
+.fantasy-select {
+  background: var(--fantasy-parchment);
+  border: 2px solid var(--fantasy-gold);
+  border-radius: 6px;
+  padding: 0.75rem;
+  font-family: 'MedievalSharp', cursive;
+  font-size: 1rem;
+  color: var(--fantasy-dark);
+  cursor: pointer;
+}
+
+/* Result Display */
+.fantasy-result {
+  background: var(--fantasy-parchment-dark);
+  border: 2px solid var(--fantasy-green);
+  border-radius: 8px;
+  padding: 1rem;
+  font-family: 'MedievalSharp', cursive;
+  font-size: 1.1rem;
+  color: var(--fantasy-green);
+  font-weight: bold;
+}
+
+/* Quick Roll Buttons */
+.fantasy-quick-roll-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.fantasy-quick-roll-button {
+  background: linear-gradient(to bottom, var(--fantasy-blue), var(--fantasy-blue-light));
+  color: white;
+  border: 2px solid var(--fantasy-dark);
+  padding: 0.5rem;
+  font-family: 'Cinzel', serif;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.fantasy-quick-roll-button:hover {
+  background: linear-gradient(to bottom, var(--fantasy-blue-light), var(--fantasy-blue));
+  transform: translateY(-1px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .fantasy-nav-content {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .fantasy-title {
+    font-size: 2.5rem;
+  }
+  
+  .fantasy-dropdown {
+    position: static;
+    display: none;
+    width: 100%;
+  }
+  
+  .fantasy-nav-group:hover .fantasy-dropdown {
+    display: block;
+  }
+
+  /* Mobile-specific improvements */
+  .fantasy-nav-button {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+  }
+
+  .fantasy-container {
+    padding: 0 0.5rem;
+  }
+
+  .fantasy-main {
+    padding: 1rem 0;
+  }
+
+  .fantasy-welcome {
+    padding: 1rem;
+  }
+
+  .fantasy-card {
+    padding: 1rem;
+  }
+
+  /* Touch-friendly button sizes */
+  .fantasy-button {
+    padding: 1rem 1.5rem;
+    font-size: 1.1rem;
+  }
+
+  /* Prevent zoom on input focus */
+  input, select, textarea {
+    font-size: 16px !important;
+  }
+
+  /* Better mobile navigation */
+  .fantasy-nav-group {
+    width: 100%;
+  }
+
+  .fantasy-nav-button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Very small devices */
+@media (max-width: 480px) {
+  .fantasy-title {
+    font-size: 2rem;
+  }
+
+  .fantasy-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .fantasy-nav-button {
+    font-size: 0.9rem;
+    padding: 0.75rem;
+  }
+
+  .fantasy-button {
+    padding: 0.875rem 1rem;
+  }
+}
+
+/* PWA-specific styles for install prompt */
+.pwa-install-prompt {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  background: var(--fantasy-green);
+  color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 10000;
+  font-family: 'MedievalSharp', cursive;
+}
+
+.pwa-install-button {
+  background: var(--fantasy-gold);
+  color: var(--fantasy-dark);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: 'Cinzel', serif;
+  font-weight: bold;
+  margin-left: 0.5rem;
+}
